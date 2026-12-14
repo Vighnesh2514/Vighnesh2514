@@ -52,12 +52,6 @@ I love turning random ideas into working products and experimenting with new tec
 
 [![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)](https://github.com/Vighnesh2514/github-readme-stats)
 
-### 🔝 Top Contributed Repo
-
-[](#-top-contributed-repo)
-
-[![](https://github-contributor-stats.vercel.app/api?username=Vighnesh2514&limit=5&theme=dark&combine_all_yearly_contributions=true)](https://github.com/Vighnesh2514/github-readme-stats)
-
 ---
 
 [![](https://visitcount.itsvg.in)](https://visitcount.itsvg.in)
