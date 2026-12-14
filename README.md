@@ -63,26 +63,18 @@ I love turning random ideas into working products — from chatbots and vision s
 
 ---
 
-## 🏆 GitHub Trophies
+## 📂 Projects (Reference)
 
-<p align="left">
-  <img src="https://github-profile-trophy.vercel.app/?username=Vighnesh2514&theme=radical&no-frame=false&no-bg=false&margin-w=4" alt="GitHub Trophies" />
-</p>
+Inspired by the builds shared in the reference profile:
 
----
-
-## 📂 Featured Projects
-
-| Project | Description | Tech |
-|---------|-------------|------|
-| **Coding-agent** | Autonomous local AI coding agent powered by Ollama with interactive CLI, agentic loop, and native tool-calling | Python, Ollama |
-| **GNN-brain** | 3D knowledge graph of a college — chat with nodes (students, teachers, projects, HOD, Dean) | Python |
-| **weather-news-automation** | Smart automation system fetching weather & tech news via APIs, with trend analysis and daily markdown reports | Node.js, JavaScript |
-| **diet_planner-** | AI-powered diet planner — scan food images, track meals, get real-time nutrition insights | AI, Web |
-| **ai-chatbot** | Interactive AI chatbot interface | HTML |
-| **Prompt-Based-Communication-Extention** | Communication extension built on prompt-based logic | JavaScript |
-| **bulkbloaker** | Bulk blocking utility | — |
-| **Atomic-Vision** | Vision-based AI application | Python |
+- **Coding-agent** — Autonomous local AI coding agent powered by Ollama with interactive CLI, agentic loop, and native tool-calling (Python, Ollama)
+- **GNN-brain** — 3D knowledge graph of a college — chat with nodes (students, teachers, projects, HOD, Dean) (Python)
+- **weather-news-automation** — Smart automation system fetching weather & tech news via APIs, with trend analysis and daily markdown reports (Node.js, JavaScript)
+- **diet_planner-** — AI-powered diet planner — scan food images, track meals, get real-time nutrition insights (AI, Web)
+- **ai-chatbot** — Interactive AI chatbot interface (HTML)
+- **Prompt-Based-Communication-Extention** — Communication extension built on prompt-based logic (JavaScript)
+- **bulkbloaker** — Bulk blocking utility
+- **Atomic-Vision** — Vision-based AI application (Python)
 
 ---
 
@@ -92,7 +84,7 @@ I love turning random ideas into working products — from chatbots and vision s
   <a href="https://linkedin.com/in/Vighnesh2514" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:pantanamonivighnesh@gmail.com">
+  <a href="mailto:pantanamonivighnes@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
@@ -101,9 +93,3 @@ I love turning random ideas into working products — from chatbots and vision s
 
 > ⭐ **Star this repo** if you like what I build!  
 > 📈 Feel free to explore my repositories and open issues or PRs — I'm always open to collaboration.
-
----
-
-<p align="center">
-  <img src="https://visitcount.itsvg.in" alt="Visitor count" />
-</p>
